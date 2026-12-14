@@ -167,6 +167,17 @@ html:not(.js) .flow-foot b{color:var(--accent)}
 .case-after dt{margin-top:0;color:var(--accent)}
 .case-after dd{color:var(--text);font-weight:500}
 .cases-cta{margin:40px 0 0}
+/* Trzy karty obok siebie: wiersze (KPI, tytuł, Przed, Rozwiązanie, Po) wspólne dla wszystkich kart,
+   więc pole „Po” zaczyna się na tej samej wysokości, a tekst nad nim nigdy na nie nie wchodzi. */
+@media (min-width:1024px){
+  @supports (grid-template-rows:subgrid){
+    .cases{grid-template-rows:repeat(5,auto);row-gap:0}
+    .case{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0}
+    .case dl{display:contents}
+    .case-how{margin-bottom:24px}
+    .case-after{margin-top:0;align-self:stretch}
+  }
+}
 
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
 .steps li{position:relative;border-top:2px solid var(--line2);padding-top:24px}
