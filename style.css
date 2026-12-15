@@ -332,6 +332,18 @@ form.contact .btn{width:100%;margin-top:6px}
 }
 
 /* --- responsywność --- */
+/* Na niższych ekranach zostaw miejsce na przyciski nad gradientem kadru. */
+@media (min-width:821px) and (max-height:800px){
+  .story.is-live .hero h1{font-size:clamp(2.4rem,min(4.5vw,8vh),4.4rem);margin-bottom:18px}
+  .story.is-live .hero .eyebrow{margin-bottom:16px}
+  .story.is-live .hero .lead{font-size:1.05rem;margin-bottom:22px}
+}
+@media (min-width:1024px) and (max-height:620px){
+  .story.is-live .hero-grid{align-items:start}
+  .story.is-live .hero .eyebrow{margin-bottom:10px;padding-block:3px}
+  .story.is-live .hero h1{font-size:2.4rem;margin-bottom:12px}
+  .story.is-live .hero .lead{font-size:1rem;line-height:1.45;margin-bottom:16px}
+}
 @media (max-width:1023px){
   .hero-grid{grid-template-columns:1fr;gap:40px}
   .flow{max-width:520px}
