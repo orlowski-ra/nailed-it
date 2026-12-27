@@ -126,9 +126,9 @@ header nav{margin-left:auto;gap:clamp(16px,1.9vw,38px);white-space:nowrap}
 @media(max-width:760px),(max-height:500px){.night .status.przerwa{font-size:21px}}
 .table .odpowiedz{margin:16px 0 0;font-size:16px}
 .odpowiedz a{font-weight:720;text-decoration:underline;text-underline-offset:4px;min-height:0}
-.month{background:var(--g);color:var(--c);border-left:8px solid var(--a);padding:26px 30px;margin-top:10px}
-.month p{margin:0;max-width:none;font:500 clamp(23px,2vw,34px)/1.25 fraunces,Georgia,serif;letter-spacing:-.02em}
-.month p+p{margin-top:8px;color:var(--a)}
+.month{margin-top:26px}
+.month p{margin:0;max-width:none;font:500 clamp(21px,1.7vw,28px)/1.35 fraunces,Georgia,serif;letter-spacing:-.02em}
+.month p+p{margin-top:4px}
 .budowa{min-height:62svh;padding:9vw 6vw;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
 .budowa h1{font-size:clamp(46px,7vw,120px)}.budowa i{color:var(--red)}.budowa p{font-size:22px}
 /* Warsztaty: duży napis na środku zdjęcia */
