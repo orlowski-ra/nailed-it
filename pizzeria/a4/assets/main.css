@@ -133,3 +133,4 @@ header nav{margin-left:auto;gap:clamp(16px,1.9vw,38px);white-space:nowrap}
 .budowa h1{font-size:clamp(46px,7vw,120px)}.budowa i{color:var(--red)}.budowa p{font-size:22px}
 /* Warsztaty: duży napis na środku zdjęcia */
 .workshop figcaption{inset:50% auto auto 50%;transform:translate(-50%,-50%);width:max-content;max-width:92%;margin:0;text-align:center;font-size:clamp(25px,2.7vw,46px);font-weight:750;line-height:1.15;padding:0;background:none;color:#fff;text-shadow:0 0 3px #000,0 2px 10px #000,0 0 26px #000c}
+.foodphoto>img[src*=pizza-wegetarianska]{object-position:60% 50%}
