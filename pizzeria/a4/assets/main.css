@@ -108,7 +108,7 @@ nav a{min-width:46px}.fine img{aspect-ratio:1}.night h1{font-size:min(7.7vw,139p
 .podmiana[data-foto=pizza-capri] img{object-position:62% 50%}
 .podmiana[data-foto=pizza-wegetarianska] img{object-position:60% 50%}
 #pizza .price:not([data-foto])>:is(strong,b){opacity:.8}
-#pizza .price:not([data-foto])>span{opacity:.7}
+#pizza .price:not([data-foto])>span{opacity:1;color:color-mix(in srgb,var(--g) 70%,transparent)}
 @media(max-width:760px){.foodphoto:has(.podmiana){position:relative;top:auto}}
 @media(prefers-reduced-motion:reduce){.podmiana.widac{animation:none}}
 /* Nagłówek: nazwa · adres · telefon */
@@ -128,9 +128,11 @@ header nav{margin-left:auto;gap:clamp(16px,1.9vw,38px);white-space:nowrap}
 .odpowiedz a{font-weight:720;text-decoration:underline;text-underline-offset:4px;min-height:0}
 .month{margin-top:26px}
 .month p{margin:0;max-width:none;font:500 clamp(21px,1.7vw,28px)/1.35 fraunces,Georgia,serif;letter-spacing:-.02em}
-.month p+p{margin-top:4px}
 .budowa{min-height:62svh;padding:9vw 6vw;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
 .budowa h1{font-size:clamp(46px,7vw,120px)}.budowa i{color:var(--red)}.budowa p{font-size:22px}
-/* Warsztaty: duży napis na środku zdjęcia */
-.workshop figcaption{inset:50% auto auto 50%;transform:translate(-50%,-50%);width:max-content;max-width:92%;margin:0;text-align:center;font-size:clamp(25px,2.7vw,46px);font-weight:750;line-height:1.15;padding:0;background:none;color:#fff;text-shadow:0 0 3px #000,0 2px 10px #000,0 0 26px #000c}
 .foodphoto>img[src*=pizza-wegetarianska]{object-position:60% 50%}
+/* Menu: wege przy nazwie i ostrość w papryczkach */
+.price .wege{font:italic 600 .78em/1 fraunces,Georgia,serif;letter-spacing:0;color:#1f6b2a;margin-left:.2em}
+.price .ostrosc{display:inline-flex;gap:1px;vertical-align:-.4em;margin-left:.35em;color:#000;white-space:nowrap}
+.ostrosc svg{width:auto;height:1.65em}
+.ostrosc u{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
