@@ -140,7 +140,7 @@ header nav{margin-left:auto;gap:clamp(16px,1.9vw,38px);white-space:nowrap}
 .sklep h1{font-size:clamp(56px,7vw,120px);margin:12px 0 10px}
 .sklep .wstep p{font-size:clamp(18px,1.6vw,25px);max-width:44ch;margin:0}
 .towary{display:grid;grid-template-columns:repeat(3,1fr);gap:3vw;margin-top:3vw}
-.towary img{width:100%;height:auto;aspect-ratio:1.4;object-fit:cover}
+.towary img{width:100%;height:auto;aspect-ratio:1.5875;object-fit:cover}
 .towary h2{font-size:clamp(25px,2.2vw,40px);letter-spacing:-.03em;margin:18px 0 6px}
 .towary p{margin:0;max-width:36ch}
 .sklep .uwaga{font-size:15px;opacity:.75;margin:22px 0 0}
