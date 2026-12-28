@@ -128,11 +128,24 @@ header nav{margin-left:auto;gap:clamp(16px,1.9vw,38px);white-space:nowrap}
 .odpowiedz a{font-weight:720;text-decoration:underline;text-underline-offset:4px;min-height:0}
 .month{margin-top:26px}
 .month p{margin:0;max-width:none;font:500 clamp(21px,1.7vw,28px)/1.35 fraunces,Georgia,serif;letter-spacing:-.02em}
-.budowa{min-height:62svh;padding:9vw 6vw;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
-.budowa h1{font-size:clamp(46px,7vw,120px)}.budowa i{color:var(--red)}.budowa p{font-size:22px}
 .foodphoto>img[src*=pizza-wegetarianska]{object-position:60% 50%}
 /* Menu: wege przy nazwie i ostrość w papryczkach */
 .price .wege{font:italic 600 .78em/1 fraunces,Georgia,serif;letter-spacing:0;color:#1f6b2a;margin-left:.2em}
 .price .ostrosc{display:inline-flex;gap:1px;vertical-align:-.4em;margin-left:.35em;color:#000;white-space:nowrap}
 .ostrosc svg{width:auto;height:1.65em}
 .ostrosc u{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.foodphoto>img[src*=pizza-4-sery]{object-position:50% 50%}
+/* Sklep */
+.sklep{padding:3.5vw 6vw 6vw}
+.sklep h1{font-size:clamp(56px,7vw,120px);margin:12px 0 10px}
+.sklep .wstep p{font-size:clamp(18px,1.6vw,25px);max-width:44ch;margin:0}
+.towary{display:grid;grid-template-columns:repeat(3,1fr);gap:3vw;margin-top:3vw}
+.towary img{width:100%;height:auto;aspect-ratio:1.4;object-fit:cover}
+.towary h2{font-size:clamp(25px,2.2vw,40px);letter-spacing:-.03em;margin:18px 0 6px}
+.towary p{margin:0;max-width:36ch}
+.sklep .uwaga{font-size:15px;opacity:.75;margin:22px 0 0}
+.zakup{display:flex;justify-content:space-between;align-items:center;gap:4vw;margin-top:3.5vw;padding-top:3vw;border-top:1px solid #16362a42}
+.zakup h2{font-size:clamp(34px,3.6vw,64px);margin:0 0 10px}.zakup i{color:var(--red)}
+.zakup p{max-width:52ch;margin:0;font-size:18px}
+@media(max-width:1000px){.zakup{display:block}.zakup .actions{margin-top:20px}}
+@media(max-width:760px){.sklep{padding:22px 5vw 40px}.towary{display:block;margin-top:24px}.towary article+article{margin-top:30px}.towary h2{margin-top:14px}.zakup{margin-top:28px;padding-top:26px}}
