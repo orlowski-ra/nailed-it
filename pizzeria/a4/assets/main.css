@@ -131,7 +131,7 @@ header nav{margin-left:auto;gap:clamp(16px,1.9vw,38px);white-space:nowrap}
 .foodphoto>img[src*=pizza-wegetarianska]{object-position:60% 50%}
 /* Menu: wege przy nazwie i ostrość w papryczkach */
 .price .wege{font:italic 600 .78em/1 fraunces,Georgia,serif;letter-spacing:0;color:#1f6b2a;margin-left:.2em}
-.price .ostrosc{display:inline-flex;gap:1px;vertical-align:-.4em;margin-left:.35em;color:#000;white-space:nowrap}
+.price .ostrosc{display:inline-flex;gap:1px;vertical-align:-.4em;margin-left:.35em;color:#b3000c;white-space:nowrap}
 .ostrosc svg{width:auto;height:1.65em}
 .ostrosc u{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .foodphoto>img[src*=pizza-4-sery]{object-position:50% 50%}
