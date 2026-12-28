@@ -38,7 +38,7 @@ nav a{min-width:46px}.fine img{aspect-ratio:1}.night h1{font-size:min(7.7vw,139p
 .live .step{position:absolute;inset:0;opacity:0;visibility:hidden;transform:translateY(38px);transition:opacity .42s,transform .56s,visibility .56s;grid-template-rows:100%;padding:0}
 .live .step.before{transform:translateY(-38px)}
 .live .step.now{opacity:1;visibility:visible;transform:none;transition-delay:.07s}
-.live .step img{height:100%}.step:first-child img{object-position:50% 60%}
+.live .step img{height:100%}.step:first-child img{object-position:0 60%}
 .step p{font-size:clamp(17px,1.42vw,24px);margin-bottom:0}
 .steps{display:none}.live .steps{position:relative;display:flex;gap:0;justify-content:space-around;border-top:1px solid #918e8059}
 .steps:before{content:'';position:absolute;top:-2px;left:0;height:3px;background:var(--mark);width:var(--pos)}
