@@ -149,3 +149,4 @@ header nav{margin-left:auto;gap:clamp(16px,1.9vw,38px);white-space:nowrap}
 .zakup p{max-width:52ch;margin:0;font-size:18px}
 @media(max-width:1000px){.zakup{display:block}.zakup .actions{margin-top:20px}}
 @media(max-width:760px){.sklep{padding:22px 5vw 40px}.towary{display:block;margin-top:24px}.towary article+article{margin-top:30px}.towary h2{margin-top:14px}.zakup{margin-top:28px;padding-top:26px}}
+.towary .info{margin-top:10px;font-weight:680}
