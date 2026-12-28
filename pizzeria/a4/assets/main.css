@@ -150,6 +150,5 @@ header nav{margin-left:auto;gap:clamp(16px,1.9vw,38px);white-space:nowrap}
 @media(max-width:1000px){.zakup{display:block}.zakup .actions{margin-top:20px}}
 @media(max-width:760px){.sklep{padding:22px 5vw 40px}.towary{display:block;margin-top:24px}.towary article+article{margin-top:30px}.towary h2{margin-top:14px}.zakup{margin-top:28px;padding-top:26px}}
 .towary .info{margin-top:10px;font-weight:680}
-/* Food truck: na wąskim oknie komputera osobny plik ze zbliżeniem na osobę z prawej */
-.step picture{display:contents}.step source{display:none}
-@media(min-width:761px) and (max-aspect-ratio:4/3){.step:first-child img{object-position:12% 60%}}
+/* Food truck: im węższe okno, tym bardziej kadr zjeżdża na osobę z prawej. Na telefonie mieszczą się obie */
+@media(min-width:761px){.step:first-child img{object-position:75% 60%}}
