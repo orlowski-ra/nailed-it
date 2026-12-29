@@ -1,12 +1,18 @@
 const $=q=>document.querySelector(q),all=q=>[...document.querySelectorAll(q)]
+const przerwy=JSON.parse($('#przerwy').textContent)
+const wpis=d=>przerwy.find(([od,kon])=>od<=d&&d<=kon)
+const tydzien=d=>new Date(d+'T12:00Z').getUTCDay(),nastepny=d=>new Date(Date.parse(d+'T12:00Z')+864e5).toISOString().slice(0,10)
+function godziny(d){const p=wpis(d),t=tydzien(d);return p?p[2]&&p.slice(2):t===0?['12:00','19:00']:t>=3&&['12:00','20:00']}
+function otwarcie(d){for(let i=0;i<90;i++){d=nastepny(d);if(godziny(d))return d}}
+const krotko=d=>d.slice(8)+'.'+d.slice(5,7)
 function update(d=new Date()){
- const pl=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Warsaw',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit'}).formatToParts(d).map(s=>[s.type,s.value]))
- const date=pl.year+'-'+pl.month+'-'+pl.day,h=+pl.hour,day=new Date(date+'T12:00Z').getUTCDay()
- let end=['2026-12-31','2027-01-01'].includes(date)?20:day===0?19:day>=3?20:0
- let breaktime=date>='2026-12-21'&&date<='2026-12-30'
- const open=!breaktime&&h>=12&&h<end
- all('[data-hours]').forEach(x=>{x.textContent=breaktime?'Przerwa do 30.12 · wracamy 31.12 o 12:00':!end?'Dziś zamknięte · otwieramy w środę o 12:00':h<12?'Dziś otwarte 12:00–'+end+':00':open?'Otwarte dziś do '+end+':00':'Dziś już zamknięte';x.parentNode.classList.toggle('open',open);x.parentNode.classList.toggle('przerwa',breaktime)})
- all('[data-holiday]').forEach(x=>x.hidden=date>'2027-01-01')
+ const pl=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Warsaw',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).formatToParts(d).map(s=>[s.type,s.value]))
+ const date=pl.year+'-'+pl.month+'-'+pl.day,h=pl.hour+':'+pl.minute,g=godziny(date),p=wpis(date),breaktime=!!p&&!p[2],dalej=otwarcie(date)
+ const open=!!g&&h>=g[0]&&h<g[1]
+ const kiedy=dalej?godziny(dalej)[0]:''
+ const text=breaktime?'Przerwa do '+krotko(p[1])+(dalej?' · wracamy '+krotko(dalej)+' o '+kiedy:''):!g?'Dziś zamknięte'+(dalej?' · otwieramy '+['w niedzielę','w poniedziałek','we wtorek','w środę','w czwartek','w piątek','w sobotę'][tydzien(dalej)]+' o '+kiedy:''):h<g[0]?'Dziś otwarte '+g[0]+'–'+g[1]:open?'Otwarte dziś do '+g[1]:'Dziś już zamknięte'
+ all('[data-hours]').forEach(x=>{x.textContent=text;x.parentNode.classList.toggle('open',open);x.parentNode.classList.toggle('przerwa',breaktime)})
+ all('[data-do]').forEach(x=>x.hidden=date>x.dataset.do)
 }
 update();setInterval(()=>update(),30000)
 function fly(open){$('#fly').hidden=!open;$('#toggle').setAttribute('aria-expanded',open)}

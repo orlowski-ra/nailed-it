@@ -152,3 +152,7 @@ header nav{margin-left:auto;gap:clamp(16px,1.9vw,38px);white-space:nowrap}
 .towary .info{margin-top:10px;font-weight:680}
 /* Food truck: im węższe okno, tym bardziej kadr zjeżdża na osobę z prawej. Na telefonie mieszczą się obie */
 @media(min-width:761px){.step:first-child img{object-position:75% 60%}}
+.wyjatki span{display:block}.wyjatki span[hidden]{display:none}
+/* Podpis wykonawcy */
+.podpis{grid-column:1/-1;margin:0;font-size:14px;opacity:.7}.podpis a{min-height:0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.podpis{margin-top:14px}}
